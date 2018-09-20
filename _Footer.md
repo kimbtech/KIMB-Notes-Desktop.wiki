@@ -1,1 +1,1 @@
-&copy; [KIMB-technologies](https://github.com/kimbtech)
+&copy; [KIMB-technologies](https://github.com/kimb-technologies)
